@@ -1,3 +1,5 @@
+> **Credit:** this project follows [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) (DevOps bootcamp practice, 2026). I deployed it myself on my own AWS account to learn the services; the architecture and guide are from the original author.
+
 # Deploy Java Application on AWS 3-Tier Architecture
 
 ![AWS Architecture](https://imgur.com/b9iHwVc.png)
